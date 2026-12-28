@@ -135,3 +135,8 @@ The current implementation has passed all 7 automated tests using Pytest.
 Day 1 foundation and initial tool generation implementation completed.
 
 Further features are planned for the upcoming development stages.
+
+## Demo Video
+
+Watch the project demo:
+[Click here to watch the demo]((https://drive.google.com/file/d/1IRYVYRdW14JJ7ybOWQsNDP9qbdqviBpx/view?usp=sharing))
