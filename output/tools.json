@@ -1,0 +1,20 @@
+[
+    {
+        "name": "getWeather with me",
+        "description": "Get current weather",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "city": {
+                    "type": "string",
+                    "description": "Name of the city"
+                }
+            },
+            "required": [
+                "city"
+            ]
+        },
+        "risk_flags": [],
+        "requires_confirmation": false
+    }
+]

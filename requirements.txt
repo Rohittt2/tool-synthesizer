@@ -1,0 +1,8 @@
+
+streamlit
+pyyaml
+openapi-spec-validator
+typer
+pytest
+httpx
+jsonschema
