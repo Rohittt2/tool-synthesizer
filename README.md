@@ -139,4 +139,5 @@ Further features are planned for the upcoming development stages.
 ## Demo Video
 
 Watch the project demo:
-[Click here to watch the demo]((https://drive.google.com/file/d/1IRYVYRdW14JJ7ybOWQsNDP9qbdqviBpx/view?usp=sharing))
+
+[Click here to watch the demo](https://drive.google.com/file/d/1IRYVYRdW14JJ7ybOWQsNDP9qbdqviBpx/view?usp=sharing)
