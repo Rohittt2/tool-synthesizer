@@ -21,4 +21,3 @@ All notable changes to this project are documented in this file.
 - Improved error handling for invalid specifications.
 - Added validation and testing support.
 - Improved generated tool descriptions and output.
-
